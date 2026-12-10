@@ -1,7 +1,7 @@
 name: PlateRunner
-version: "0.1.0"
+version: "0.2.0"
 slug: platerunner
-description: Print farm dashboard for your 3D printers
+description: Print farm dashboard and cameras for your 3D printers
 url: https://platerunner3d.com
 arch:
   - aarch64
